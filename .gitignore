@@ -1,0 +1,6 @@
+offer.txt
+STATUS.md
+handoff-*.md
+.impeccable/
+node_modules/
+.env
